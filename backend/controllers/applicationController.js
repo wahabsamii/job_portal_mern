@@ -12,9 +12,6 @@ export const postApplication = async (req, res, next) => {
         );
       }
   
-      // console.log("Received Files:", req.file);
-      // console.log("Received Body:", req.body);
-  
       if (!req.file) {
         return next(new ErrorHandler("Resume File Required!", 400));
       }
